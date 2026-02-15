@@ -1,0 +1,44 @@
+[
+	{
+		"name": "King Arthro",
+		"location": "Eureka Pagos",
+		"weather": [ "Fog" ],
+		"imageName": [ "King Arthro.png", "Smallshell.png", "Blitzring.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Cassie",
+		"location": "Eureka Pagos",
+		"weather": [ "Blizzards" ],
+		"imageName": [ "Cassie.png", "Copycat Bulb.png", "Cassie Earring.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Pazuzu",
+		"location": "Eureka Anemos",
+		"weather": [ "Gales" ],
+		"imageName": [ "Pazuzu.png", "Pazuzu's Feather.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Penthesilea",
+		"location": "Eureka Pyros",
+		"weather": [ "Heat Waves" ],
+		"imageName": [ "Penthesilea.png", "Penthesilea's Flame.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Skoll",
+		"location": "Eureka Pyros",
+		"weather": [ "Blizzards" ],
+		"imageName": [ "Skoll.png", "Fenrir Pup.png", "Skoll's Claw.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Louhi",
+		"location": "Eureka Pagos",
+		"hours": [ "night" ],
+		"imageName": [ "Louhi.png", "Louhi's Ice.png", "Notorious Monster.png" ]
+	},
+	{
+		"name": "Goldemar",
+		"location": "Eureka Hydatos",
+		"hours": [ "night" ],
+		"imageName": [ "Goldemar.png", "Goldemar's Horn.png", "Notorious Monster.png" ]
+	}
+]
