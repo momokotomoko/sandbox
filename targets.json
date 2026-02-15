@@ -36,9 +36,9 @@
 		"imageName": [ "Louhi.png", "Louhi's Ice.png", "Notorious Monster.png" ]
 	},
 	{
-		"name": "Goldemar",
-		"location": "Eureka Hydatos",
-		"hours": [ "night" ],
-		"imageName": [ "Goldemar.png", "Goldemar's Horn.png", "Notorious Monster.png" ]
+		"name": "Jahannam",
+		"location": "Eureka Anemos",
+		"weather": [ "Gales" ],
+		"imageName": [ "Jahannam.png", "Notorious Monster.png" ]
 	}
 ]
